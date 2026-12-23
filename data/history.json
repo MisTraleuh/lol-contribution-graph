@@ -224,12 +224,13 @@
         "2026-12-16": 3,
         "2026-12-18": 3,
         "2026-12-19": 1,
-        "2026-12-22": 2
+        "2026-12-22": 4,
+        "2026-12-23": 5
       },
-      "fetchedThrough": "2026-12-22",
+      "fetchedThrough": "2026-12-23",
       "profile": {
         "iconId": 29,
-        "level": 241
+        "level": 242
       },
       "puuid": "6YOLYtQhh8qL7IhWxBrshgLnz-yhecQpdQN8uyByz3fBaNl5v-_q_ACRONIpe2ZZf8abF1qxeeisBA",
       "rank": {
@@ -241,13 +242,6 @@
         "wins": 313
       },
       "roles": {
-        "EUW1_8075387497": "MIDDLE",
-        "EUW1_8075498814": "JUNGLE",
-        "EUW1_8075659044": "JUNGLE",
-        "EUW1_8075723732": "TOP",
-        "EUW1_8075773350": "JUNGLE",
-        "EUW1_8076757322": "TOP",
-        "EUW1_8076856691": "JUNGLE",
         "EUW1_8077535751": "JUNGLE",
         "EUW1_8077608292": "JUNGLE",
         "EUW1_8077785251": "JUNGLE",
@@ -260,7 +254,14 @@
         "EUW1_8080827475": "TOP",
         "EUW1_8081215235": "JUNGLE",
         "EUW1_8084722474": "TOP",
-        "EUW1_8084747986": "TOP"
+        "EUW1_8084747986": "TOP",
+        "EUW1_8084969600": "TOP",
+        "EUW1_8085001485": "TOP",
+        "EUW1_8085024514": "TOP",
+        "EUW1_8085063779": "TOP",
+        "EUW1_8085078158": "TOP",
+        "EUW1_8085100736": "MIDDLE",
+        "EUW1_8085115966": "MIDDLE"
       },
       "topRole": "JUNGLE",
       "trackedSince": "2025-08-11"
