@@ -226,7 +226,8 @@
         "2026-12-19": 1,
         "2026-12-22": 4,
         "2026-12-23": 16,
-        "2026-12-24": 1
+        "2026-12-24": 1,
+        "2026-12-29": 2
       },
       "fetchedThrough": "2026-12-29",
       "profile": {
@@ -236,15 +237,13 @@
       "puuid": "6YOLYtQhh8qL7IhWxBrshgLnz-yhecQpdQN8uyByz3fBaNl5v-_q_ACRONIpe2ZZf8abF1qxeeisBA",
       "rank": {
         "division": "IV",
-        "losses": 305,
-        "lp": 38,
+        "losses": 306,
+        "lp": 33,
         "queue": "solo",
         "tier": "PLATINUM",
-        "wins": 317
+        "wins": 318
       },
       "roles": {
-        "EUW1_8084747986": "TOP",
-        "EUW1_8084969600": "TOP",
         "EUW1_8085001485": "TOP",
         "EUW1_8085024514": "TOP",
         "EUW1_8085063779": "TOP",
@@ -262,7 +261,9 @@
         "EUW1_8085776383": "JUNGLE",
         "EUW1_8085835282": "MIDDLE",
         "EUW1_8085955137": "MIDDLE",
-        "EUW1_8086298090": "JUNGLE"
+        "EUW1_8086298090": "JUNGLE",
+        "EUW1_8091494841": "JUNGLE",
+        "EUW1_8091544636": "JUNGLE"
       },
       "topRole": "MIDDLE",
       "trackedSince": "2025-08-11"
