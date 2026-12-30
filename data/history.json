@@ -228,30 +228,23 @@
         "2026-12-23": 16,
         "2026-12-24": 1,
         "2026-12-29": 5,
-        "2026-12-30": 4
+        "2026-12-30": 11
       },
       "fetchedThrough": "2026-12-30",
       "profile": {
         "iconId": 29,
-        "level": 243
+        "level": 244
       },
       "puuid": "6YOLYtQhh8qL7IhWxBrshgLnz-yhecQpdQN8uyByz3fBaNl5v-_q_ACRONIpe2ZZf8abF1qxeeisBA",
       "rank": {
         "division": "IV",
-        "losses": 310,
-        "lp": 0,
+        "losses": 312,
+        "lp": 74,
         "queue": "solo",
         "tier": "PLATINUM",
-        "wins": 319
+        "wins": 324
       },
       "roles": {
-        "EUW1_8085360838": "MIDDLE",
-        "EUW1_8085367297": "MIDDLE",
-        "EUW1_8085399802": "MIDDLE",
-        "EUW1_8085425984": "MIDDLE",
-        "EUW1_8085449948": "JUNGLE",
-        "EUW1_8085492252": "JUNGLE",
-        "EUW1_8085743752": "JUNGLE",
         "EUW1_8085776383": "JUNGLE",
         "EUW1_8085835282": "MIDDLE",
         "EUW1_8085955137": "MIDDLE",
@@ -264,7 +257,14 @@
         "EUW1_8091867801": "JUNGLE",
         "EUW1_8091909055": "JUNGLE",
         "EUW1_8091971735": "JUNGLE",
-        "EUW1_8091994840": "JUNGLE"
+        "EUW1_8091994840": "JUNGLE",
+        "EUW1_8092245866": "UTILITY",
+        "EUW1_8092270762": "JUNGLE",
+        "EUW1_8092328990": "UTILITY",
+        "EUW1_8092404852": "JUNGLE",
+        "EUW1_8092435191": "JUNGLE",
+        "EUW1_8092523491": "JUNGLE",
+        "EUW1_8092533221": "JUNGLE"
       },
       "topRole": "JUNGLE",
       "trackedSince": "2025-08-11"
